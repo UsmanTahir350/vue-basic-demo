@@ -1,0 +1,24 @@
+{
+  "name": "vue-basic-demo",
+  "version": "1.0.0",
+  "description": "A demo project showcasing the main features of Vue.js.",
+  "main": "src/main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "serve": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.2.0"
+  },
+  "devDependencies": {
+    "vite": "^2.0.0"
+  },
+  "keywords": [
+    "vue",
+    "demo",
+    "project"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
